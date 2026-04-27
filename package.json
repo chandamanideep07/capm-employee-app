@@ -1,0 +1,26 @@
+{
+  "name": "capm-employee-app",
+  "version": "1.0.0",
+  "private": true,
+
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@cap-js/sqlite": "^2"
+  },
+
+  "scripts": {
+    "start": "cds run"
+  },
+
+  "cds": {
+    "requires": {
+      "auth": {
+        "kind": "mocked"
+      }
+    }
+  },
+
+  "sapux": [
+    "app/employees"
+  ]
+}
